@@ -147,6 +147,7 @@ hr{
 .casa img{
   display: block;
   margin: auto;
+   margin-top: 10px;
   margin-block-end: 20px;
   width: 45%;
   box-shadow: 10px 10px 6px grey;
@@ -160,4 +161,5 @@ hr{
   border-radius: 10px;
   border: 2px solid gray;
   box-shadow: 1px 5px 6px grey;
+
 }
